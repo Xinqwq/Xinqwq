@@ -42,17 +42,11 @@
 
 ---
 
-![Profile View Counter](https://komarev.com/ghpvc/?username=Xinqwq&style=for-the-badge)
-
 <p align="center">
-  <a href="https://count.getloli.com" target="_blank">
-    <img alt="Kelsi" src="https://count.getloli.com/@Xinqwq.github?name=Xinqwq.github&theme=booru-lewd&padding=7&offset=0&align=top&scale=1&pixelated=1&darkmode=auto">
+  <a href="https://github.com/journey-ad/Moe-Counter">
+    <img alt="Profile views in digits, pixel characters and mahjong tiles" src="assets/profile-views.svg">
   </a>
-</p>
-<p align="center">
-  <a href="https://count.getloli.com" target="_blank">
-    <img alt="Kelsi" src="https://count.getloli.com/@Xinqwq.github?name=Xinqwq.github&theme=booru-mjg&padding=7&offset=0&align=top&scale=1&pixelated=1&darkmode=auto">
-  </a>
+  <img alt="" width="1" height="1" src="https://komarev.com/ghpvc/?username=Xinqwq&amp;style=pixel">
 </p>
 
 <!-- ## Star History
