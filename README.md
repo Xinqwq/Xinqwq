@@ -13,8 +13,8 @@
 - ⚡ Fun fact: I enjoy deep discussions on psychology and decision-making!
 
 ## Skills
-[![My Skills](https://skillicons.dev/icons?i=java,nodejs,css,javascript,react,py,docker,linux,mysql,mongodb,nginx,redis,bitbucket,github,figma,unreal,blender&theme=dark)](https://github.com/Xinqwq)
-<!--[![My Skills](https://skillicons.dev/icons?i=java,nodejs,css,javascript,react,py,docker,linux,mysql,mongodb,nginx,redis,bitbucket,github,figma,unreal,blender&theme=light)](https://github.com/Xinqwq)-->
+[![My Skills](https://skillicons.dev/icons?i=rust,cs,java,py,ts,javascript,css,react,nodejs,vite,tauri,dotnet,threejs,godot,unreal,blender,figma,sqlite,mysql,mongodb,redis,nginx,docker,linux,github,bitbucket&theme=dark&perline=13)](https://github.com/Xinqwq)
+<!--[![My Skills](https://skillicons.dev/icons?i=rust,cs,java,py,ts,javascript,css,react,nodejs,vite,tauri,dotnet,threejs,godot,unreal,blender,figma,sqlite,mysql,mongodb,redis,nginx,docker,linux,github,bitbucket&theme=light&perline=13)](https://github.com/Xinqwq)-->
 
 
 ## Contact
