@@ -28,9 +28,17 @@
   <img alt="github-snake" src="https://raw.githubusercontent.com/Xinqwq/Xinqwq/output/github-contribution-grid-snake.svg">
 </picture>
 <br>
-🐍Animation created with [Platane/snk](https://github.com/Platane/snk)
+🐍 Animation created with <a href="https://github.com/Platane/snk">Platane/snk</a>
 <br>
 <br>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://prsdx.yourtomo.workers.dev/preview?username=Xinqwq&amp;theme=dark">
+  <source media="(prefers-color-scheme: light)" srcset="https://prsdx.yourtomo.workers.dev/preview?username=Xinqwq&amp;theme=light">
+  <img alt="Tomo, a pixel cat that reacts to my GitHub activity" src="https://prsdx.yourtomo.workers.dev/preview?username=Xinqwq&amp;theme=light" width="100%">
+</picture>
+<br>
+🐱 Tomo reacts to my GitHub activity · <a href="https://github.com/knowprasad/YourTomo">YourTomo</a>
 
 ---
 
