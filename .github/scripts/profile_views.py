@@ -10,6 +10,7 @@ BADGE = "https://komarev.com/ghpvc/?username=Xinqwq&style=for-the-badge"
 THEMES = ("https://raw.githubusercontent.com/journey-ad/Moe-Counter/"
           "0d942bdd5b1903246a57e8e54a7088bf634f677b/assets/theme")
 OUTPUT = Path("assets/profile-views.svg")
+HISTORY_OFFSET = 1405 - 563  # Previous total minus Komarev's reading at migration.
 
 
 def get_count():
@@ -54,8 +55,8 @@ def render(count):
 
 
 if __name__ == "__main__":
-    count = get_count()
-    print(f"Komarev profile views: {count}")
+    count = get_count() + HISTORY_OFFSET
+    print(f"Profile views including history: {count}")
     if OUTPUT.exists() and ET.parse(OUTPUT).getroot().get("aria-label") == f"Profile views: {count}":
         raise SystemExit(0)
     svg = render(count)
